@@ -1,1 +1,1 @@
-# Welcome My IPTV Playlist
+# IPTV Playlist
