@@ -30,7 +30,7 @@ https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8?e=1784102572&u=ee5437
 #EXTINF:-1 tvg-logo="https://api.cirkletv.com/files/boishakhi_tv_1787807188472_9bf2f8a91d87e1ee.webp",Boishakhi
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 #EXTINF:-1 tvg-logo="https://api.cirkletv.com/files/btv_chittagon_1786432685103_26cda34dfa055d6d.webp",BTV Chattogram
-https://streams.btvlive.gov.bd/live/f67b5d89-72cd-431b-b4b5-131317e5fe8c/BD/a707f2dc-9704-413a-a67c-17c64a77c350/index.m3u8
+http://209.58.168.113:1935/live/BTV/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://api.cirkletv.com/files/c32c347d7b31cb064ccae43eb331ec94_1788515672058_ede7c0f08cbd3492.webp",BTV National
 https://nkafmbewiff.gpcdn.net/tile_2/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://PS6F-JQBv9knK3AHqjVz/posters/0f83ee72-be0f-4861-94df-30b158d3df8d.webp",B4U Music
