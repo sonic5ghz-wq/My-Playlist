@@ -84,6 +84,10 @@ https://prod-linear-media.toffeelive.com/cdn/live/jamuna_tv/playlist.m3u8?edge-c
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Zee%20Cinema%20HD.png",Zee Cinema HD
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Zee%20Action.png",Zee Action
+http://103.175.73.12:8080/live/270/270_0.m3u8
+
+
 
 #EXTINF:-1 tvg-logo="https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8",Live Quran TV
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
