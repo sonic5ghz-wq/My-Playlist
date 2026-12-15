@@ -100,10 +100,10 @@ https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
 https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Ekattor.png",Ekattor HD
-https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/1705.m3u8
+https://prod-linear-media.toffeelive.com/cdn/live/ekattor_tv/playlist.m3u8?edge-cache-token=Expires=1797316066~Starts=1797312466~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMjdlMWI3ZWItMjVlYi00Njg1LThiYzYtZTc4MGM1NjFiM2MwIn0~Signature=skHZOahX3zFP7VXOauTOQgaQQlZmL7pr1GZuBxUP3hzK66b6Lr4Opb3HEEXKAN3q0tWbjjJa8bReJOXg3LiiDw&nocache=1797312468041
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Ekhon%20TV.png",Ekhon TV
-https://stream.ottplus.live/live/ekhon_tv_abr/index.m3u8
+https://prod-linear-media.toffeelive.com/cdn/live/ekhon_tv/playlist.m3u8?edge-cache-token=Expires=1797316001~Starts=1797312401~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMjdlMWI3ZWItMjVlYi00Njg1LThiYzYtZTc4MGM1NjFiM2MwIn0~Signature=ok_4ZFHimWlGWUGikHK_32Pr3JnRJ2c1ObATeblotSAeCAkgAsgy-qg5u5S4MuDugihhFFQTm3guyNdxuCALBw&nocache=1797312403254
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/ETV_E.png",Ekushey TV
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
@@ -133,7 +133,7 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Jamuna%20TV.png",Jamuna TV
-https://owrcovcrpy.gpcdn.net/bpk-tv/1701/output/1701-audio_113312_eng=113200-video=1692000.m3u8
+https://prod-linear-media.toffeelive.com/cdn/live/jamuna_tv/playlist.m3u8?edge-cache-token=Expires=1797316105~Starts=1797312505~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMjdlMWI3ZWItMjVlYi00Njg1LThiYzYtZTc4MGM1NjFiM2MwIn0~Signature=RT9piQ-e2bXZThOCeUr0fLmTAJtr0A3qMVZcHev03LrZeTI0oWdK72EfGUAx1D0iyGIXR4gGH9JkaCfc1ih7CQ&nocache=1797312506729
 
 #EXTINF:-1 tvg-logo="https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8",Live Quran TV
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
