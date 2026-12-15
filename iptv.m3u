@@ -231,6 +231,10 @@ https://starsportshindiii.pages.dev/index.m3u8
 #EXTINF:-1 tvg-logo="https://api.cirkletv.com/files/HD_SMU_1784992895143_2d95a62dcff70bd0.webp",Sun Music
 https://hls.sunmusic.live/hls/stream.m3u8
 
+#EXTM3U
+#EXTINF:-1 tvg-logo="",T Sports HD
+https://tvsen5.aynaott.com/Tndtrtnudrnur/index.m3u8
+
 #EXTINF:-1 tvg-logo="",TNT SPORTS 3
 https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 
