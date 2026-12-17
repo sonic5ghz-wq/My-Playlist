@@ -48,6 +48,15 @@ jobs:
             sed -i "/^# Last Update:/a # Last Updated: ${last_updated}" iptv.m3u
           fi
 
+          channel_count=$(grep -c '^#EXTINF:' iptv.m3u || true)
+          if grep -q '^# All channel[[:space:]]*:' iptv.m3u; then
+            sed -i -E "s/^# All channel[[:space:]]*:.*/# All channel : ${channel_count}/" iptv.m3u
+          elif grep -q '^# Playlist name[[:space:]]*:' iptv.m3u; then
+            sed -i "/^# Playlist name[[:space:]]*:/a # All channel : ${channel_count}" iptv.m3u
+          else
+            sed -i "1a # All channel : ${channel_count}" iptv.m3u
+          fi
+
       - name: Commit timestamp change
         run: |
           set -euo pipefail
