@@ -16,10 +16,9 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Check AynaOTT stream URLs
-        env:
-          GITHUB_STEP_SUMMARY: ${{ github.step_summary }}
         run: |
           python3 <<'PY'
+          from os import environ
           from pathlib import Path
           from urllib.error import HTTPError, URLError
           from urllib.parse import urlsplit
@@ -62,14 +61,14 @@ jobs:
           if failures:
               summary.extend(["Potentially unreachable links (entries were not changed):", ""])
               summary.extend(f"- {channel}: {status}" for channel, status in failures)
-              Path(__import__("os").environ["GITHUB_STEP_SUMMARY"]).write_text(
-                  "\n".join(summary) + "\n", encoding="utf-8"
-              )
-              raise SystemExit(f"{len(failures)} AynaOTT URL(s) may be unreachable; see the job summary.")
+          else:
+              summary.append("All checked URLs returned a successful HTTP response.")
 
-          summary.append("All checked URLs returned a successful HTTP response.")
-          Path(__import__("os").environ["GITHUB_STEP_SUMMARY"]).write_text(
+          Path(environ["GITHUB_STEP_SUMMARY"]).write_text(
               "\n".join(summary) + "\n", encoding="utf-8"
           )
+
+          if failures:
+              raise SystemExit(f"{len(failures)} AynaOTT URL(s) may be unreachable; see the job summary.")
           print(f"All {len(entries)} AynaOTT URL(s) returned a successful HTTP response.")
           PY
