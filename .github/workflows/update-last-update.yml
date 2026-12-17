@@ -1,0 +1,58 @@
+name: Update Playlist Last Update
+
+on:
+  push:
+    paths:
+      - "iptv.m3u"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: playlist-last-update
+  cancel-in-progress: true
+
+jobs:
+  update-last-update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out playlist
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Update timestamp
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          timestamp=$(TZ='Asia/Dhaka' date '+%I:%M %p %d-%m-%Y')
+
+          if grep -q '^# Last Update:' iptv.m3u; then
+            sed -i "s/^# Last Update:.*/# Last Update: ${timestamp}/" iptv.m3u
+          else
+            if grep -q '^# Playlist Name:' iptv.m3u; then
+              sed -i "/^# Playlist Name:/a # Last Update: ${timestamp}" iptv.m3u
+            else
+              sed -i "1a # Last Update: ${timestamp}" iptv.m3u
+            fi
+          fi
+
+      - name: Commit timestamp change
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git diff --quiet -- iptv.m3u; then
+            echo "Timestamp is already current; no commit needed."
+            exit 0
+          fi
+
+          git add iptv.m3u
+          git commit -m "Update playlist last update timestamp"
+          git push origin HEAD:main
