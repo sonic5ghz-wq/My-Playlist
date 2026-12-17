@@ -23,21 +23,29 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Update timestamp
+      - name: Update timestamps
         shell: bash
         run: |
           set -euo pipefail
 
-          timestamp=$(TZ='Asia/Dhaka' date '+%I:%M %p %d-%m-%Y')
+          epoch=$(date +%s)
+          last_update=$(TZ='Asia/Dhaka' date -d "@${epoch}" '+%I:%M %p %d-%m-%Y')
+          last_updated=$(TZ='Asia/Dhaka' date -d "@${epoch}" '+%I:%M:%S %p (%d.%m.%Y) (BD Time)')
 
           if grep -q '^# Last Update:' iptv.m3u; then
-            sed -i "s/^# Last Update:.*/# Last Update: ${timestamp}/" iptv.m3u
+            sed -i "s/^# Last Update:.*/# Last Update: ${last_update}/" iptv.m3u
           else
             if grep -q '^# Playlist Name:' iptv.m3u; then
-              sed -i "/^# Playlist Name:/a # Last Update: ${timestamp}" iptv.m3u
+              sed -i "/^# Playlist Name:/a # Last Update: ${last_update}" iptv.m3u
             else
-              sed -i "1a # Last Update: ${timestamp}" iptv.m3u
+              sed -i "1a # Last Update: ${last_update}" iptv.m3u
             fi
+          fi
+
+          if grep -q '^# Last Updated:' iptv.m3u; then
+            sed -i "s/^# Last Updated:.*/# Last Updated: ${last_updated}/" iptv.m3u
+          else
+            sed -i "/^# Last Update:/a # Last Updated: ${last_updated}" iptv.m3u
           fi
 
       - name: Commit timestamp change
