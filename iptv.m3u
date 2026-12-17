@@ -120,6 +120,11 @@ https://cdn.pishow.tv/ott/live/1456/master.m3u8
 #EXTINF:-1 tvg-logo="https://KC6x-JQBv9knK3AHqjYc/posters/55e554f1-dbbb-47bd-97fe-fca878726c4c.webp",Discovery HD
 https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
 
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Discovery%20Kids.png",Discovery Kids
+https://drk6xq0vhn.gpcdn.net/hls/discovery_kids.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://api.cirkletv.com/files/In_Shot_20260808_131440307_1788346873916_e5ea4d216bd37c40.webp",Duronto
 https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip
 
