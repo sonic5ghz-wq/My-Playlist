@@ -187,6 +187,11 @@ https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8
 
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/HUM%20Masala.png" ,HUM Masala
+https://drk6xq0vhn.gpcdn.net/hls/hum_masala.m3u8
+
+
+
 #EXTINF:-1 tvg-logo="",Iran News
 https://dev-live.livetvstream.co.uk/LS-63503-4/chunklist_b1196000.m3u8
 
