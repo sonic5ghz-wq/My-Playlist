@@ -344,6 +344,11 @@ https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 
 
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/StarGold%20HD.jpg" ,Star Gold HD
+https://livetv.shamon-cable.net:8443/StarGold/tracks-v1a1/mono.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/main/India/star-sports-1-hd-hindi-in.png",Star Sports-1 Hindi
 https://starsportshindiii.pages.dev/index.m3u8
 
