@@ -365,7 +365,7 @@ https://hls.sunmusic.live/hls/stream.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/T%20Sports.png",T Sports HD
-https://livetv.shamon-cable.net/proxy/proxy.php?id=93d8e02c41bc4d8565d4c1150161032181d3
+https://swapnofilx.duckdns.org/api/live/tsports/hd.m3u8
 
 
 #EXTINF:-1 tvg-logo="",TNT SPORTS 3
