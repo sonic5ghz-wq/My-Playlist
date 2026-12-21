@@ -408,6 +408,12 @@ https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/zee_tv_hd_x7vb3yn9pd6wr2k.m3u8
 
 
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/ZING.png",Zing
+https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m_720/index.m3u8
+
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Zoom%20TV.png",Zoom Music
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 
