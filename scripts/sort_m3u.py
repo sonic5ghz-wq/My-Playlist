@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sort M3U channel entries alphabetically, with number-led names last."""
+"""Sort M3U channel entries by name, placing symbol-led names last."""
 
 from pathlib import Path
 import sys
@@ -19,8 +19,8 @@ def channel_name(extinf: str) -> str:
 
 
 def channel_sort_key(name: str) -> tuple[bool, str]:
-    """Put names beginning with a digit after alphabetic and symbol-led names."""
-    return (bool(name) and name[0].isdigit(), name.casefold())
+    """Sort digit- and letter-led names together, then symbol-led names."""
+    return (not name or not name[0].isalnum(), name.casefold())
 
 
 def sort_playlist(path: Path) -> bool:
