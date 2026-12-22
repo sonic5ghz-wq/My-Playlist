@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sort M3U channel entries alphabetically by their display name."""
+"""Sort M3U channel entries alphabetically, with number-led names last."""
 
 from pathlib import Path
 import sys
@@ -18,6 +18,11 @@ def channel_name(extinf: str) -> str:
     raise ValueError(f"Missing channel name in {extinf.rstrip()!r}")
 
 
+def channel_sort_key(name: str) -> tuple[bool, str]:
+    """Put names beginning with a digit after alphabetic and symbol-led names."""
+    return (bool(name) and name[0].isdigit(), name.casefold())
+
+
 def sort_playlist(path: Path) -> bool:
     original = path.read_text(encoding="utf-8")
     lines = original.splitlines(keepends=True)
@@ -32,7 +37,7 @@ def sort_playlist(path: Path) -> bool:
         block = lines[start:end]
         blocks.append((channel_name(block[0]), block))
 
-    sorted_content = "".join(header + [line for _, block in sorted(blocks, key=lambda item: item[0].casefold()) for line in block])
+    sorted_content = "".join(header + [line for _, block in sorted(blocks, key=lambda item: channel_sort_key(item[0])) for line in block]).rstrip() + "\n"
     if sorted_content == original:
         return False
     path.write_text(sorted_content, encoding="utf-8")

@@ -15,7 +15,7 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Sort channels alphabetically
+      - name: Sort channels alphabetically, with numbered names last
         run: python3 scripts/sort_m3u.py iptv.m3u
       - name: Commit sorted playlist if needed
         run: |
