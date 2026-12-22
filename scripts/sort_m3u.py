@@ -18,9 +18,19 @@ def channel_name(extinf: str) -> str:
     raise ValueError(f"Missing channel name in {extinf.rstrip()!r}")
 
 
-def channel_sort_key(name: str) -> tuple[bool, str]:
-    """Sort digit- and letter-led names together, then symbol-led names."""
-    return (not name or not name[0].isalnum(), name.casefold())
+def channel_sort_key(name: str) -> tuple[int, int, str]:
+    """Sort normally, then place requested music channels at the very end."""
+    last_channels = ("9xm", "8xm", "9x jalwa")
+    normalized_name = name.casefold().strip()
+
+    if normalized_name in last_channels:
+        return (2, last_channels.index(normalized_name), normalized_name)
+
+    return (
+        1 if not name or not name[0].isalnum() else 0,
+        0,
+        normalized_name,
+    )
 
 
 def sort_playlist(path: Path) -> bool:
