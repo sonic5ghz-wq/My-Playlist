@@ -1,0 +1,29 @@
+name: Sort IPTV channels
+
+on:
+  push:
+    paths:
+      - iptv.m3u
+
+permissions:
+  contents: write
+
+jobs:
+  sort:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Sort channels alphabetically
+        run: python3 scripts/sort_m3u.py iptv.m3u
+      - name: Commit sorted playlist if needed
+        run: |
+          if git diff --quiet -- iptv.m3u; then
+            echo "Playlist is already sorted."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add iptv.m3u
+          git commit -m "Sort IPTV channels alphabetically"
+          git push
