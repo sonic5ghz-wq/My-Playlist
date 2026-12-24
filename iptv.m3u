@@ -181,6 +181,11 @@ https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 
 
+
+#EXTINF:-1 tvg-name="Express Entertainment" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Express%20Entertainment.png",Express Entertainment
+https://drk6xq0vhn.gpcdn.net/hls/express_entertainment_720/index.m3u8
+
+
 #EXTINF:-1 tvg-name="France 24" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/France%2024.png",France 24
 https://a-cdn.klowdtv.com/live2/france24_720p/chunks.m3u8
 
