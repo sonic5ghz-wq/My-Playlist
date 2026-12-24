@@ -4,7 +4,7 @@
 # Playlist name : snaph Playlist
 # Developed by: Shuvo Hossain
 # Telegram group : https://t.me/+qid_VKgh2w04NWE1
-# All channel : 106
+# All channel : 104
 #=================================
 
 
@@ -39,9 +39,6 @@ https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
 #EXTINF:-1 tvg-name="ATN Bangla" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/ATN%20Bangla.png",ATN Bangla
 https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8
 
-
-#EXTINF:-1 tvg-name="ATN Bangla UK" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/ATN%20Bangla%20UK.png",ATN Bangla UK
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
 
 
 #EXTINF:-1 tvg-name="ATN News" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/ATN%20News.png",ATN News
@@ -277,9 +274,6 @@ https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/NTV.jpg",NTV
 https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
-
-#EXTINF:-1 tvg-name="NTV Europe" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/NTV%20Europe.jpg",NTV Europe
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/live-orgin/ntvuk00332211.stream/chunks.m3u8
 
 
 #EXTINF:-1 tvg-name="Pogo" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Pogo.png",Pogo
