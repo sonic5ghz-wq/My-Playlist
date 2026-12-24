@@ -189,8 +189,16 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 https://drk6xq0vhn.gpcdn.net/hls/hum_masala.m3u8
 
 
+
+
 #EXTINF:-1 tvg-name="HUM TV" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/HUM%20TV.png",HUM TV
 https://drk6xq0vhn.gpcdn.net/hls/hum_tv_720/index.m3u8
+
+
+
+#EXTINF:-1 tvg-name="HUM Sitaray" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/HUM%20Sitaray.jpg",HUM Sitaray
+https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
+
 
 
 #EXTINF:-1 tvg-name="Independent TV" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/INDEPENDENT.png" ,Independent TV
