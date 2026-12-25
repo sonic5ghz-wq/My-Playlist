@@ -1,7 +1,7 @@
 #EXTM3U
 # Last Update: 11:48 PM 24-12-2026
 #=================================
-# Playlist name : snaph Playlist
+# Playlist name : Snaph Playlist
 # Developed by: Shuvo Hossain
 # Telegram group : https://t.me/+qid_VKgh2w04NWE1
 # All channel : 106
@@ -363,6 +363,11 @@ https://srktv.net/srktvhls/cdnlive_srktv_1080/index.m3u8
 
 #EXTINF:-1 tvg-name="Star Gold HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/StarGold%20HD.jpg" ,Star Gold HD
 https://livetv.shamon-cable.net:8443/StarGold/tracks-v1a1/mono.m3u8
+
+
+
+#EXTINF:-1tvg-name="Star Plus UK" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/StarPlus.jpg",Star Plus UK
+https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunklist.m3u8
 
 
 #EXTINF:-1 tvg-name="Star Jalsha HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Star%20Jalsha%20HD.png",Star Jalsha HD
