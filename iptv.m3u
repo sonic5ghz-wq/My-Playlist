@@ -366,13 +366,13 @@ https://livetv.shamon-cable.net:8443/StarGold/tracks-v1a1/mono.m3u8
 
 
 
-#EXTINF:-1tvg-name="Star Plus UK" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/StarPlus.jpg",Star Plus UK
-https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunklist.m3u8
-
-
 #EXTINF:-1 tvg-name="Star Jalsha HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Star%20Jalsha%20HD.png",Star Jalsha HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 
+
+
+#EXTINF:-1tvg-name="Star Plus UK" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/StarPlus.jpg",Star Plus UK
+https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunklist.m3u8
 
 
 #EXTINF:-1 tvg-name="Star Sports-1 Hindi" tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/main/India/star-sports-1-hd-hindi-in.png",Star Sports-1 Hindi
