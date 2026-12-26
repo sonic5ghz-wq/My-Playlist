@@ -89,6 +89,12 @@ https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_2/1080p.m3u8
 
 
+
+#EXTINF:-1 tvg-name="BTV News" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/BTV%20News.png",BTV News
+https://drk6xq0vhn.gpcdn.net/hls/btv_world_720/index.m3u8
+
+
+
 #EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Cartoon%20Network.png",Cartoon Network
 https://drk6xq0vhn.gpcdn.net/hls/cn_sd.m3u8
 
