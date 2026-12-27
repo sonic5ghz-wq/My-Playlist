@@ -389,6 +389,10 @@ https://srktv.net/srktvhls/cdnlive_srktv_1080/index.m3u8
 https://livetv.shamon-cable.net:8443/StarGold/tracks-v1a1/mono.m3u8
 
 
+#EXTINF:-1 tvg-name="Star Gold Select HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Star%20Gold%20Select%20HD.png",Star Gold Select HD
+http://103.213.31.80:80/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny8xOS8yMDI2IDc6MDI6MDIgUE0maGFzaF92YWx1ZT1FOWl1U0czemRXbjg1eGZsZHJMM09BPT0mdmFsaWRtaW51dGVzPTYwJmlkPWV5SjBlWEFpT2lKS1YxUWlMQ0poYkdjaU9pSlNVekkxTmlKOS5leUpsZUhBaU9qRTNPRFEyTlRnME5qQXNJbk4xWW5OamNtbGlaWEpmYVdRaU9pSXlNREExTkRZeElpd2ljM1JpSWpvaU1EQXlNalpFT1RnMU56VXlJbjAuVHdCQ0dvOHpBRGNoWlg2aVN2MHVUTUZYSXNCME1lYmtNRVpGRmdLcHBGdw==
+
+
 
 #EXTINF:-1 tvg-name="Star Jalsha HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Star%20Jalsha%20HD.png",Star Jalsha HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
