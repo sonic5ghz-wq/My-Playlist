@@ -146,6 +146,11 @@ https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
 
 
+
+#EXTINF:-1 tvg-name="Colors Cineplex HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Colors%20Cineplex%20HD.jpg",Colors Cineplex HD
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
+
+
 #EXTINF:-1 tvg-name="DBC News" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/DBC%20News.png" ,DBC News
 https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8
 
