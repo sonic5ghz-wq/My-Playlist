@@ -264,12 +264,6 @@ https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
 
 
 
-
-#EXTINF:-1 tvg-name="Jalsha Movies" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Jalsha%20Movies.jpg",Jalsha Movies
-https://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=jalsha_movies_sd&sm=.m3u8
-
-
-
 #EXTINF:-1 tvg-name="Jamuna TV" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Jamuna%20TV.png",Jamuna TV
 https://tvsen6.aynaott.com/KGdZEdA7qzsd/index.m3u8
 
@@ -400,8 +394,7 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
 https://srktv.net/srktvhls/cdnlive_srktv_1080/index.m3u8
 
 
-#EXTINF:-1 tvg-name="Star Gold HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/StarGold%20HD.jpg" ,Star Gold HD
-https://livetv.shamon-cable.net:8443/StarGold/tracks-v1a1/mono.m3u8
+
 
 
 #EXTINF:-1 tvg-name="Star Gold Select HD" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Star%20Gold%20Select%20HD.png",Star Gold Select HD
