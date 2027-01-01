@@ -269,14 +269,14 @@ https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8
 https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8
 
 
+#EXTINF:-1 tvg-name="Jamuna TV" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Jamuna%20TV.png",Jamuna TV
+https://tvsen6.aynaott.com/KGdZEdA7qzsd/index.m3u8
+
+
 #EXTINF:-1 tvg-name="Joo Music" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Joo%20Music.jpg",Joo Music
 https://livecdn.live247stream.com/joomusic/tv/joomusic/stream/chunks.m3u8
 
 
-
-
-#EXTINF:-1 tvg-name="Jamuna TV" tvg-logo="https://raw.githubusercontent.com/sonic5ghz-wq/Channels-PNG/refs/heads/main/Jamuna%20TV.png",Jamuna TV
-https://tvsen6.aynaott.com/KGdZEdA7qzsd/index.m3u8
 
 
 #EXTINF:-1 tvg-name="Live Quran TV" tvg-logo="https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8",Live Quran TV
